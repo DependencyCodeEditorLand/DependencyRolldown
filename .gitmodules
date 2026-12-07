@@ -1,14 +1,4 @@
-[submodule "Cargo"]
-path = Cargo
-url = ssh://git@github.com/CodeEditorLand/DependencyRolldownCargo.git
-ignore = all
-
-[submodule "NPM"]
-path = NPM
-url = ssh://git@github.com/CodeEditorLand/DependencyRolldownNPM.git
-ignore = all
-
 [submodule "Dependency"]
-path = Dependency
-url = ssh://git@github.com/CodeEditorLand/DependencyRolldownDependency.git
-ignore = all
+	path = Dependency
+	url = ssh://git@github.com/DependencyCodeEditorLand/DependencyRolldownDependency.git
+	ignore = all
